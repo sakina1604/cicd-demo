@@ -1,4 +1,3 @@
-```yaml
 name: CI/CD Pipeline - Test and Deploy to AWS Ubuntu
 
 
@@ -54,4 +53,4 @@ jobs:
             sleep 2
             curl -f http://localhost:5000/health
           EOF
-```
+
